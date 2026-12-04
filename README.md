@@ -38,3 +38,7 @@ Các bài được thiết kế để tự làm theo yêu cầu, có gợi ý v�
 ## Dự án tổng hợp
 
 Xem [thiết kế Azure Lab Store](/home/chitailam/project/azure-X/DU-AN-AZURE.md) để hiểu các chặng, ma trận quyền và yêu cầu security. Đây là thiết kế dự án; các lab hiện tại chưa được chuyển thành một chuỗi dự án hoàn chỉnh.
+
+## Lộ trình Online Boutique trên Azure
+
+Bắt đầu tại [Online Boutique trên Azure](online-boutique-labs/README.md): các bài từ nền tảng, mạng, identity đến Terraform, GitHub Actions, AKS và xử lý sự cố, dựa trên repo `../microservices-demo`.
