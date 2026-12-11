@@ -1,1 +1,3 @@
 .azure-cli/
+config.bat
+node_modules
